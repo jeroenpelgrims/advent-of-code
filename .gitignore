@@ -5,3 +5,4 @@ bin
 target
 .vscode
 Cargo.lock
+.zig-cache
